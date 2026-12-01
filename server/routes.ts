@@ -146,7 +146,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
               content: `Here's the LinkedIn context: ${JSON.stringify(linkedinContext)}\n\nHere's the Resume context: ${JSON.stringify(resumeContext)}\n\nUser question: ${message}`
             }
           ],
-          model: 'gemma2-9b-it',
+          model: 'openai/gpt-oss-120b',
           temperature: 1,
           max_tokens: 1024,
           top_p: 1,
