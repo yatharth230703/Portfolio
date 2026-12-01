@@ -22,7 +22,7 @@ export default function Personal() {
           <Comment>
             <span>// Personal Information Module</span><br />
             <span>// Author: Yatharth Bisht</span><br />
-            <span>// Description: AI Developer & Software Developer Profile</span>
+            <span>// Description: AI Engineer & Full-Stack Developer Profile</span>
           </Comment>
           
           <div>
@@ -47,8 +47,8 @@ export default function Personal() {
                   {/* Personal Information */}
                   <div className="mb-3">
                     <h2 className="text-lg font-semibold text-primary-ide">Yatharth Bisht</h2>
-                    <p className="text-secondary-ide text-sm">AI Developer & Full-Stack Engineer</p>
-                    <p className="text-secondary-ide text-xs">B.Tech Computer Engineering @ DTU</p>
+                    <p className="text-secondary-ide text-sm">Developer (Data Engineering & AI) @ EXL Service</p>
+                    <p className="text-secondary-ide text-xs">B.Tech Computer Engineering @ DTU (2022–2026) · 8.51 CGPA</p>
                   </div>
                   
                   {/* Social Links in Single Line */}
@@ -92,8 +92,9 @@ export default function Personal() {
             <Card className="bg-sidebar border-ide p-3">
               <h3 className="text-sm font-semibold text-red-400 mb-2">About Me</h3>
               <p className="text-primary-ide leading-relaxed text-xs">
-                Final year student at DTU, passionate about AI and Automation. Learning by building .
-                Currently seeking full-time opportunities in AI Engineering, Software Development, and Fullstack.
+                DTU Computer Engineering graduate building agentic AI systems. Currently at EXL Service's CloudOps team,
+                shipping multi-agent pipelines on Google AI ADK for enterprise clients. Previously Engineering Project Lead at CITO
+                (Hamburg) and Founding Engineer at SCAILE. First-author IEEE publication on explainable multimodal stock prediction.
               </p>
             </Card>
 
@@ -101,12 +102,13 @@ export default function Personal() {
             <Card className="bg-sidebar border-ide p-3">
               <h3 className="text-sm font-semibold text-red-400 mb-2">Achievements</h3>
               <div className="space-y-1 text-xs text-primary-ide">
+                <div>• First author, IEEE ICSCCC'26 — Multimodal Stock Market Prediction review</div>
+                <div>• Plausity (CITO venture): USD 25,000 Google for Startups cloud grant</div>
+                <div>• Organized Brainwave 2026: national hackathon, INR 25 lakh prize pool, 4,500+ signups</div>
+                <div>• Amazon ML Summer School 2025: top 5% of 60,000</div>
                 <div>• Amazon ML Challenge: National Rank 135/700,000</div>
-                <div>• CodeChef Starters 159: Global Rank 4</div>
-                <div>• Kaggle Playground S4E6: Global Rank 198</div>
-                <div>• Selected for IITB-RISC Research Summit</div>
-                <div>• 700+ DSA problems solved on LeetCode</div>
-                <div>• Selected for Amazon ML Summer School 2025</div>
+                <div>• CodeChef Starters 159: Global Rank 4 · Kaggle Playground S4E6: Global Rank 198</div>
+                <div>• 700+ DSA problems solved</div>
               </div>
             </Card>
           </div>

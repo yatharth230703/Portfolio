@@ -13,6 +13,7 @@ interface Project {
   description: string;
   display_tech_stack: string;
   link: string;
+  site?: string;
   image: string;
   category: string;
 }
@@ -365,9 +366,21 @@ export default function Projects() {
                           className="flex items-center gap-2 text-accent-blue hover:text-warning-orange p-0 h-auto text-xs sm:text-sm"
                           onClick={() => window.open(selectedProject.link, '_blank')}
                         >
-                          <Github className="h-3 w-3 sm:h-4 sm:w-4" />
-                          <span>View Code</span>
+                          {selectedProject.link.includes("github.com") ? (
+                            <><Github className="h-3 w-3 sm:h-4 sm:w-4" /><span>View Code</span></>
+                          ) : (
+                            <><ExternalLink className="h-3 w-3 sm:h-4 sm:w-4" /><span>View Site</span></>
+                          )}
                         </Button>
+                        {selectedProject.site && (
+                          <Button 
+                            variant="ghost" 
+                            className="flex items-center gap-2 text-accent-blue hover:text-warning-orange p-0 h-auto text-xs sm:text-sm"
+                            onClick={() => window.open(selectedProject.site, '_blank')}
+                          >
+                            <ExternalLink className="h-3 w-3 sm:h-4 sm:w-4" /><span>View Site</span>
+                          </Button>
+                        )}
                       </div>
                     </div>
                   </div>
